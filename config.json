@@ -1,0 +1,16 @@
+{
+  "prefix": "!",
+  "owner_id": 0,
+  "commands": {
+    "say":            { "name": "say",            "aliases": [] },
+    "editmsg":        { "name": "editmsg",        "aliases": [] },
+    "seticon":        { "name": "seticon",        "aliases": ["setpfp"] },
+    "setname":        { "name": "setname",        "aliases": [] },
+    "setdesc":        { "name": "setdesc",        "aliases": [] },
+    "setbanner":      { "name": "setbanner",      "aliases": [] },
+    "renamechannel":  { "name": "renamechannel",  "aliases": ["rename"] },
+    "createchannel":  { "name": "createchannel",  "aliases": ["mkchannel"] },
+    "deletechannel":  { "name": "deletechannel",  "aliases": ["rmchannel"] },
+    "help":           { "name": "help",           "aliases": [] }
+  }
+}
