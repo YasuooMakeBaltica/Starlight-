@@ -2,6 +2,8 @@
 
 An owner-only Discord bot that can send messages and edit your server.
 
+**New here? Follow [SETUP.md](SETUP.md) for a step-by-step guide (create the bot, invite it, host it free 24/7).**
+
 ## Setup
 
 1. **Create the bot** at https://discord.com/developers/applications → New Application → **Bot**.
