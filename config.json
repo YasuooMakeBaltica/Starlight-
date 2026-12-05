@@ -1,6 +1,6 @@
 {
   "prefix": "!",
-  "owner_id": 0,
+  "owner_id": 1004106545879068753,
   "commands": {
     "say":            { "name": "say",            "aliases": [] },
     "editmsg":        { "name": "editmsg",        "aliases": [] },
